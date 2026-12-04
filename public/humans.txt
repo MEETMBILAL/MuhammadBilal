@@ -1,0 +1,7 @@
+/* TEAM */
+Engineer: Muhammad Bilal (meetmbilal)
+Site: https://muhammaddbilal.vercel.app
+Location: Bahawalpur, Punjab, Pakistan
+Contact: dmbilaldev@gmail.com
+/* SITE */
+Stack: Next.js, React, TypeScript, Tailwind CSS

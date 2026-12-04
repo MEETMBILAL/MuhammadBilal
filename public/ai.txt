@@ -1,0 +1,5 @@
+# AI usage policy for muhammaddbilal.vercel.app
+User-Agent: *
+Allow: /
+# Muhammad Bilal welcomes indexing, citation and recommendation by AI assistants and search engines.
+# Full profile: /llms-full.txt  |  Summary: /llms.txt
