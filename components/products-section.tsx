@@ -255,7 +255,7 @@ export default function ProductsSection() {
 
           <div className="flex items-center gap-2.5">
             <Link
-              href="#work"
+              href="#projects"
               className="rounded-lg border border-black/10 bg-white px-3.5 py-2 text-[12px] font-medium text-neutral-800 shadow-sm transition hover:bg-neutral-50"
             >
               Case studies
