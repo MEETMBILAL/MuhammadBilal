@@ -56,7 +56,7 @@ const graph = {
   "@graph": [
     person,
     ...NAV_SCHEMA,
-    { "@type": "WebSite", "@id": `${SITE}/#website`, url: SITE, name: "Muhammad Bilal – Full Stack Engineer", publisher: { "@id": `${SITE}/#person` }, inLanguage: "en-US" },
+    { "@type": "WebSite", "@id": `${SITE}/#website`, url: SITE, name: "Muhammad Bilal", alternateName: ["Muhammad Bilal Full Stack Engineer", "meetmbilal"], publisher: { "@id": `${SITE}/#person` }, inLanguage: "en-US" },
     { "@type": "ProfilePage", "@id": `${SITE}/#profile`, url: SITE, dateModified: new Date().toISOString().slice(0, 10), primaryImageOfPage: { "@id": `${SITE}/#portrait` }, mainEntity: { "@id": `${SITE}/#person` } },
     { "@type": "ProfessionalService", "@id": `${SITE}/#service`, name: "Muhammad Bilal – Full Stack Web Development", url: SITE, email: EMAIL, telephone: PHONE, founder: { "@id": `${SITE}/#person` }, areaServed: "Worldwide", address: person.address, geo: { "@type": "GeoCoordinates", latitude: 30.5928, longitude: 71.7458 },
       hasOfferCatalog: { "@type": "OfferCatalog", name: "Web Engineering & Software Services", itemListElement: SERVICES_DATA.map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: x.title, description: x.deliverableSummary, audience: { "@type": "Audience", audienceType: x.targetAudience }, provider: { "@id": `${SITE}/#person` } } })) } },
