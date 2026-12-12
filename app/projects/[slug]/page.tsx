@@ -12,7 +12,7 @@ export function generateStaticParams() { return PROJECTS.map((p) => ({ slug: p.s
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = getProject((await params).slug); if (!p) return {};
   const title = `${p.title} Case Study`;
-  const description = `${p.summary} ${p.contribution} Case study by Muhammad Bilal, Full Stack Engineer.`;
+  const description = `${p.summary} Case study by Muhammad Bilal.`;
   return { title, description, alternates: { canonical: `/projects/${p.slug}` }, openGraph: { title, description, url: `${SITE}/projects/${p.slug}`, type: "article" } };
 }
 

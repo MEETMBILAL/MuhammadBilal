@@ -18,9 +18,9 @@ const sign = Dancing_Script({ subsets: ["latin"], weight: ["600"], variable: "--
 const mono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono-ui", display: "swap", preload: false });
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: "italic", variable: "--font-serif", display: "swap", preload: false });
 
-const title = "Muhammad Bilal | Full Stack Engineer – Next.js, TypeScript & Python/Django";
+const title = "Muhammad Bilal | Full Stack Engineer (Next.js, Django)";
 const description =
-  "Hire Muhammad Bilal, a Full Stack Developer specializing in React, Next.js, and Python/Django. Shipped production SaaS platforms, AI estimation engines, and client web applications. Based in Bahawalpur, Pakistan, available for remote projects worldwide.";
+  "Muhammad Bilal is a Full Stack Engineer building SaaS products with Next.js, TypeScript and Python/Django. Based in Bahawalpur, Pakistan, open to remote work.";
 
 export const viewport: Viewport = { themeColor: "#0a0a0a", width: "device-width", initialScale: 1, maximumScale: 5 };
 
